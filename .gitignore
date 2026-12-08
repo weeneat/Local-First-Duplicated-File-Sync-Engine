@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# syncd runtime state and benchmark data: large, kept on disk, never in git
+.syncd/
+.bench-data/
+syncd/bench/results/
+
+# The source spec PDF stays local
+localfirstdedupfilesyncengine.pdf
